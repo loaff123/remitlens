@@ -1,5 +1,7 @@
 # RemitLens
 
+[Try the interactive tool / 在线体验](https://loaff123.github.io/remitlens/)
+
 A $50 sale looks like a perfect match for a $50 deposit. Assign it there and the next $85 deposit loses its only explanation. In the [sample ledger](example.json), $32 + $18 covers the first deposit and frees up $50 + $35 for the second.
 
 RemitLens helps a bookkeeper review missing merchant payout references across several deposits at once. It finds disjoint groups of sales, fees and refunds, counts every equally good allocation and suggests one link to verify in a settlement statement. It runs offline with Node 24 and has no runtime dependencies.
