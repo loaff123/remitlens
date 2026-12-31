@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RemitLens · Payout review</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <rect width="34" height="34" rx="9" fill="#503abb" />
+          <path d="M7 10h6l5 7h9M7 24h6l5-7" fill="none" stroke="white" stroke-width="2.6" />
+          <circle cx="26" cy="17" r="4" fill="#ffbd77" />
+        </svg>
+        <b>RemitLens</b><span data-i="local"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main>
+      <div class="heading">
+        <div>
+          <h1 data-i="title"></h1>
+          <p data-i="intro"></p>
+        </div>
+        <div class="tools">
+          <select id="sample"></select
+          ><button id="edit" class="primary" data-i="edit"></button>
+        </div>
+      </div>
+      <div id="stats" aria-live="polite"></div>
+      <div id="prompt">
+        <div>
+          <h2 data-i="next"></h2>
+          <div id="question"></div>
+          <p id="advice"></p>
+        </div>
+        <div class="tools"><button id="yes" class="primary"></button><button id="no"></button></div>
+      </div>
+      <div class="sub">
+        <span id="policy"></span><button id="undo" data-i="undo"></button
+        ><button id="reset" data-i="reset"></button>
+      </div>
+      <div id="history"></div>
+      <div class="columns">
+        <section>
+          <div class="pad">
+            <h2 data-i="payouts"></h2>
+            <p data-i="pick"></p>
+          </div>
+          <div id="list"></div>
+        </section>
+        <section id="detail">
+          <div class="pad">
+            <h2 id="selected" tabindex="-1"></h2>
+            <p id="subhead"></p>
+          </div>
+          <div id="support"></div>
+          <p class="note" data-i="meaning"></p>
+        </section>
+      </div>
+      <section class="witness">
+        <div class="heading">
+          <h2 data-i="witness"></h2>
+          <form id="jump">
+            <button id="prev" type="button" data-i="prev"></button
+            ><label for="rank" data-i="rank"></label
+            ><input id="rank" inputmode="numeric" required /><button data-i="go"></button
+            ><button id="forward" type="button" data-i="forward"></button>
+          </form>
+        </div>
+        <p id="index"></p>
+        <p role="alert" id="bad"></p>
+        <div id="ledger"></div>
+        <p id="left"></p>
+        <div class="tools">
+          <button id="csv" class="primary" data-i="csv"></button><button id="save" data-i="save"></button
+          ><button id="result" data-i="result"></button>
+        </div>
+      </section>
+      <footer><span data-i="scope"></span> · <a href="./LICENSE" download>MIT</a></footer>
+    </main>
+    <dialog aria-labelledby="editTitle">
+      <h2 id="editTitle" data-i="edit"></h2>
+      <div class="tools">
+        <button id="sheet" data-i="sheet"></button><button id="asjson">JSON</button>
+      </div>
+      <label for="raw"></label><textarea id="raw" spellcheck="false" autocomplete="off"></textarea>
+      <p id="error" role="alert"></p>
+      <div class="tools">
+        <button id="use" class="primary" data-i="use"></button
+        ><button id="cancel" data-i="cancel"></button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
